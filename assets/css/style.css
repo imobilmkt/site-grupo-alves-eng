@@ -458,7 +458,7 @@ p { max-width: 62ch; }
   border-top: 2px solid var(--gold);
   padding: clamp(1.5rem, 4vw, 2.5rem);
 }
-.lead-form-card h3 { color: #fff; font-size: 1.2rem; margin-bottom: 0.5rem; }
+.lead-form-card h2, .lead-form-card h3 { color: #fff; font-size: 1.2rem; margin-bottom: 0.5rem; }
 .lead-form-card > p { color: rgba(236, 233, 226, 0.78); font-size: 0.95rem; margin-bottom: 1.5rem; }
 .lead-form { display: flex; flex-direction: column; gap: 1.1rem; }
 .form-row { display: flex; flex-direction: column; gap: 0.4rem; }
