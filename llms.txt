@@ -33,3 +33,7 @@ A Grupo Alves Engenharia atua em Recife e Região Metropolitana com equipe próp
 - Horário de atendimento: segunda a quinta, 7h às 17h; sexta, 7h às 16h
 - Instagram: https://www.instagram.com/grupoalvesengenharia/
 - CNPJ: 54.020.041/0001-79
+
+## Optional
+
+- [Conteúdo completo de todas as páginas](https://grupoalvesengenharia.com.br/llms-full.txt): versão estendida deste arquivo com o texto integral do site institucional e das páginas de serviço.
