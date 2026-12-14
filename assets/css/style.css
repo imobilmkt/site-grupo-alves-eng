@@ -323,6 +323,18 @@ p { max-width: 62ch; }
 .product-card p { color: var(--steel); font-size: 0.92rem; max-width: none; }
 .section--navy .product-card p { color: rgba(236, 233, 226, 0.78); }
 
+.product-card--photo { padding: 0; }
+.product-photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.product-card--photo .product-body { padding: clamp(1.25rem, 3vw, 1.5rem); }
+.product-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--steel-light);
+  margin-bottom: 0.5rem;
+}
+
 /* ---------- portfolio ---------- */
 .portfolio-grid {
   display: grid;
