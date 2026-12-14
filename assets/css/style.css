@@ -265,6 +265,22 @@ p { max-width: 62ch; }
 .trust-strip ul { display: flex; flex-wrap: wrap; gap: 1.75rem; }
 .trust-strip li { font-family: var(--font-display); font-weight: 700; color: #fff; font-size: 0.95rem; }
 
+/* ---------- business units ---------- */
+.units-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+.unit-card {
+  background: rgba(236, 233, 226, 0.04);
+  border: 1px solid var(--line-on-navy);
+  border-top: 2px solid var(--gold);
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+}
+.unit-number { display: block; font-family: var(--font-display); font-weight: 700; color: var(--gold); font-size: 1.1rem; margin-bottom: 0.75rem; }
+.unit-card h3 { font-size: 1.2rem; margin-bottom: 0.4rem; }
+.unit-card p { color: rgba(236, 233, 226, 0.78); font-size: 0.92rem; max-width: none; }
+
 /* ---------- portfolio ---------- */
 .portfolio-grid {
   display: grid;
@@ -550,6 +566,7 @@ p { max-width: 62ch; }
   .split { grid-template-columns: 1fr 0.9fr; }
   .split--reverse { direction: rtl; }
   .split--reverse > * { direction: ltr; }
+  .units-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (max-width: 1059px) {
