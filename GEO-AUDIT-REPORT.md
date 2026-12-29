@@ -12,7 +12,7 @@
 
 **GEO Score Geral: ≈61/100 (Regular — faixa Poor/Fair, em alta)**
 
-O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Em 29/12/2026, o proprietário confirmou e forneceu dados que resolveram várias lacunas: **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico agora estão no schema**, e o **e-mail oficial foi corrigido**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais — Instagram inativo há 8 meses) e **schema markup com erro de NAP remanescente** (telefone do schema `+5581998080553` ainda diverge do WhatsApp `wa.me/558193850266` usado em todos os CTAs — não resolvido, aguardando confirmação de qual é o número oficial).
+O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Em 29/12/2026, o proprietário confirmou e forneceu dados que resolveram várias lacunas: **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico agora estão no schema**, e o **e-mail oficial foi corrigido**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais — o Instagram está ativo, confirmado pelo proprietário, corrigindo uma leitura automatizada anterior equivocada) e **schema markup com erro de NAP remanescente** (telefone do schema `+5581998080553` ainda diverge do WhatsApp `wa.me/558193850266` usado em todos os CTAs — não resolvido, aguardando confirmação de qual é o número oficial).
 
 ### Score Breakdown
 
@@ -41,9 +41,9 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 
 ## Issues de Alta Prioridade (corrigir em 1 semana)
 
-1. **Ausência total de registro CREA/ART.** Nenhuma página menciona o número de registro no CREA (da pessoa jurídica ou da responsável técnica Yasmin Alves). Para uma empreiteira que se posiciona como "engenharia própria" no Brasil, isso é o selo legal de competência técnica — maior gap de Expertise/Trust do site. *(ainda pendente — precisa do número real)*
+1. **Ausência do número de registro no CREA.** Confirmado que Yasmin Alves é engenheira civil (`jobTitle` e descrição do Person schema atualizados em 29/12/2026), mas o nº de registro no CREA ainda não foi informado — maior gap de Expertise/Trust remanescente do site. *(ainda pendente — precisa do número real)*
 2. ~~`sameAs` do schema Organization muito raso.~~ **RESOLVIDO em 29/12/2026** — agora inclui Instagram, LinkedIn (`linkedin.com/company/grupoalvesengenharia`) e a URL canônica do Google Business Profile (`google.com/maps?cid=8554284856604588958`), substituindo o link curto `share.google/...`.
-3. **Página "Sobre" rasa (~420 palavras).** Sem ano de fundação, sem história da empresa, sem credenciais detalhadas da Yasmin Alves (formação, instituição) — já tem Person schema dedicado (`@id`), mas ainda sem `sameAs`/`image` próprios. *(parcialmente resolvido na rodada anterior; conteúdo textual segue raso)*
+3. **Página "Sobre" ainda relativamente curta.** ~~Sem ano de fundação, sem credenciais da Yasmin Alves~~ — **parcialmente resolvido em 29/12/2026**: data de fundação (22/02/2024) e especialização (engenheira civil) confirmadas pelo proprietário e aplicadas ao texto visível, ao `foundingDate`/`jobTitle` do schema e ao `llms.txt`/`llms-full.txt`. Ainda falta história da empresa mais detalhada e `sameAs`/`image` própria para o Person de Yasmin Alves.
 4. ~~`llms.txt`/`llms-full.txt` cobrem só 3 das 6 páginas.~~ **RESOLVIDO** — as 6 páginas já estão cobertas, incluindo LinkedIn e Google Maps canônico nos dados de contato.
 5. **Nenhuma verificação no Bing Webmaster Tools / IndexNow.** Sem meta tag `msvalidate.01`, sem arquivo de chave IndexNow — maior gap específico de Bing Copilot (score 47/100, o mais baixo entre as 5 plataformas avaliadas). *(precisa de acesso à conta do proprietário)*
 6. ~~Schema de geolocalização e vídeo ausentes.~~ **RESOLVIDO** — `geo`/`hasMap` e `VideoObject` já adicionados na rodada anterior.
@@ -81,7 +81,7 @@ Ponto forte do site. Passagens com score alto de citabilidade: a FAQ sobre área
 
 ### Brand Authority (15/100 — confirmado por busca real)
 
-Confirmado via busca web e fetch direto (relatório completo em `GEO-BRAND-MENTIONS.md`): a empresa é legítima (CNPJ ativo desde 22/02/2024, endereço e fundadora reais, Instagram real com 1.573 seguidores), mas **não tem nenhuma presença de terceiros** — nenhuma menção em LinkedIn, YouTube, Reddit, Wikipedia, imprensa ou diretórios setoriais do ramo (SINDUSCON-PE, Solutudo, Ohub), e o Instagram está sem post próprio há ~8 meses. Parte da baixa pegada se explica pela empresa ter só 22 meses de existência — mas isso significa que, hoje, nenhuma IA tem fonte independente para corroborar o que o site diz sobre si mesmo.
+Confirmado via busca web, fetch direto e verificação do proprietário (relatório completo em `GEO-BRAND-MENTIONS.md`): a empresa é legítima (CNPJ ativo desde 22/02/2024, endereço e fundadora reais, Instagram ativo com 1.573 seguidores, LinkedIn e Google Business Profile confirmados), mas **ainda não tem presença de terceiros independente** — nenhuma menção em YouTube, Reddit, Wikipedia, imprensa ou diretórios setoriais do ramo (SINDUSCON-PE, Solutudo, Ohub). Parte da baixa pegada se explica pela empresa ter só 22 meses de existência — mas isso significa que, hoje, nenhuma IA tem fonte independente para corroborar o que o site diz sobre si mesmo.
 
 ### Content E-E-A-T (53/100)
 
@@ -113,6 +113,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 
 ### Semana 1 — Confiança e consistência de dados (NAP)
 - [ ] Unificar telefone entre schema e WhatsApp em todas as páginas
+- [x] Confirmar ano de fundação (22/02/2024) e especialização de Yasmin Alves (engenheira civil) — aplicado ao schema, ao texto visível e ao `llms.txt`
 - [ ] Adicionar nº de CREA (PJ e/ou Yasmin Alves) no rodapé, Sobre e schema
 - [ ] Promover CSP para enforced
 - [x] Corrigir `lastmod` do sitemap e confirmar o número real de avaliações do Google (concluído — 6 avaliações, 5,0★)

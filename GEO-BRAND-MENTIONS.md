@@ -20,7 +20,7 @@
 | Reddit | 0/100 | 25% | 0 | Ausente — nenhuma menção encontrada |
 | Wikipedia/Wikidata | 0/100 | 20% | 0 | Ausente (esperado para o porte/idade da empresa) |
 | LinkedIn | 20/100 | 15% | 3.0 | Página de empresa confirmada (`linkedin.com/company/grupoalvesengenharia`), mas atividade/seguidores ainda não avaliados |
-| Outras plataformas | 20/100 | 15% | 3.0 | Instagram real confirmado (inativo ~8 meses); Google Business Profile agora confirmado completo e verificado (dono gerencia o perfil, 5,0★, 6 avaliações); sem imprensa, sem diretórios relevantes |
+| Outras plataformas | 20/100 | 15% | 3.0 | Instagram real e ativo, confirmado pelo proprietário (a verificação anterior via fetch indicava inatividade, mas foi corrigida); Google Business Profile confirmado completo e verificado (dono gerencia o perfil, 5,0★, 6 avaliações); sem imprensa, sem diretórios relevantes |
 | **Total** | | | **≈6/100** | **Minimal** |
 
 ---
@@ -62,7 +62,7 @@
 
 | Plataforma | Presença | Notas |
 |---|---|---|
-| Instagram | **Confirmado via fetch direto** | `instagram.com/grupoalvesengenharia` existe de fato, 1.573 seguidores, categoria "Construções & reformas comerciais", site vinculado corretamente. **Mas sem post próprio há ~8 meses** (último post 29/04/2026, hoje é 24/12/2026) — conta parece abandonada ou substituída por outras contas da marca (`@grupoalvesp`, `@yasmingrupoalves`, `@grupoalvesimoveis`, que têm posts recentes em dez/2026). |
+| Instagram | **Confirmado ativo pelo proprietário (29/12/2026)** | `instagram.com/grupoalvesengenharia` existe, 1.573 seguidores, categoria "Construções & reformas comerciais", site vinculado corretamente. A verificação anterior (via fetch automatizado) tinha apontado ausência de posts recentes, mas o proprietário confirmou que a conta está ativa — a leitura automatizada estava desatualizada ou incorreta. Vale manter o uso de uma única conta principal (`@grupoalvesengenharia`) como referência no `sameAs`, já que a marca também aparece em outras contas (`@grupoalvesp`, `@yasmingrupoalves`, `@grupoalvesimoveis`). |
 | Google Business Profile | **Confirmado e completo (29/12/2026)** | Screenshot do próprio proprietário confirma: perfil "Grupo Alves Engenharia", 5,0★ com 6 avaliações no Google, categoria "Construtora no Recife, Pernambuco", fotos publicadas, selo "Você gerencia este Perfil da Empresa" (verificado). Place ID/CID `8554284856604588958` agora usado como URL canônica (`google.com/maps?cid=...`) no `sameAs`, `hasMap` e nos links "Ver no Google Maps" de todas as páginas, substituindo o link curto `share.google/...` que não era confiável para crawlers. |
 | CNPJ / Registro oficial | **Confirmado e ativo** | CNPJ 54.020.041/0001-79, razão social "ALVES PESSOA ENGENHARIA E SERVIÇOS LTDA", nome fantasia "GRUPO ALVES", situação **ATIVA**, aberta em **22/02/2024**, capital social R$ 400.000, endereço bate exatamente com o do site (Rua Padre Carapuceiro, 752, Sala 1308, Boa Viagem, Recife/PE). Sócia-administradora: Yasmin Thuanny Alves da Silva Pessoa — confirma que "Yasmin Alves", citada no site como fundadora/engenheira, é uma pessoa real e é de fato a responsável legal pela empresa. |
 | Imprensa / Notícias | Ausente | Nenhuma cobertura de imprensa encontrada, mesmo buscando pelos nomes de clientes citados no site (CAOA Changan, Fênix Supermercados) junto com "Grupo Alves Engenharia" — não apareceu nenhuma conexão pública entre a empreiteira e essas obras fora do próprio site. |
@@ -80,7 +80,7 @@ A fórmula padrão (YouTube 25% + Reddit 25% + Wikipedia 20% + LinkedIn 15% + ou
 | CNPJ ativo e verificável | ✅ Confirmado |
 | Endereço físico real e consistente (site = CNPJ) | ✅ Confirmado |
 | Fundadora real e identificável | ✅ Confirmado |
-| Instagram real com seguidores reais | ✅ Confirmado, mas inativo |
+| Instagram real com seguidores reais e ativo | ✅ Confirmado pelo proprietário |
 | Google Business Profile completo e canônico | ✅ Confirmado (29/12/2026) — 5,0★, 6 avaliações, perfil verificado pelo proprietário |
 | LinkedIn da empresa | ✅ Confirmado (29/12/2026) — página existe, ainda sem avaliação de atividade |
 | Cobertura de imprensa/diretórios do setor | ❌ Ausente |
@@ -96,7 +96,7 @@ A fórmula padrão (YouTube 25% + Reddit 25% + Wikipedia 20% + LinkedIn 15% + ou
 
 1. ~~Verificar e, se necessário, remover a review "Yasmin Thuanny" do schema~~ — **Concluído.** Confirmado pelo proprietário que não é a mesma pessoa; nenhuma ação necessária.
 2. ~~Confirmar e publicar a URL canônica do Google Business Profile~~ — **Concluído.** Place ID `8554284856604588958` aplicado como `https://www.google.com/maps?cid=8554284856604588958` em `sameAs`, `hasMap` e nos links "Ver no Google Maps".
-3. **Reativar o Instagram oficial** (`@grupoalvesengenharia`) ou consolidar a comunicação em uma única conta ativa — hoje a marca está fragmentada em pelo menos 4 contas (`@grupoalvesengenharia`, `@grupoalvesp`, `@yasmingrupoalves`, `@grupoalvesimoveis`), o que dilui sinal de entidade em vez de reforçá-lo.
+3. ~~Reativar o Instagram oficial~~ — **não necessário**, o proprietário confirmou que `@grupoalvesengenharia` está ativo. Ainda vale considerar consolidar a comunicação numa única conta principal, já que a marca aparece em pelo menos 4 contas (`@grupoalvesengenharia`, `@grupoalvesp`, `@yasmingrupoalves`, `@grupoalvesimoveis`), o que dilui o sinal de entidade.
 
 ### Short-Term Strategy (Mês 1-3)
 
@@ -114,4 +114,4 @@ A fórmula padrão (YouTube 25% + Reddit 25% + Wikipedia 20% + LinkedIn 15% + ou
 
 ## Key Takeaway
 
-A marca é **legítima e verificável por registro oficial (CNPJ ativo, endereço real, fundadora real)** e, desde 29/12/2026, tem **LinkedIn e Google Business Profile confirmados e vinculados ao schema** (CID canônico, sem mais link curto não confiável). A review "Yasmin Thuanny" foi confirmada como de cliente real, sem conflito de interesse. O que falta agora é volume: nenhum YouTube, Reddit, Wikipedia, imprensa ou diretório setorial menciona a marca, e o Instagram está inativo há ~8 meses — a ação de maior impacto passa a ser reativar o Instagram e postar com regularidade no LinkedIn recém-vinculado.
+A marca é **legítima e verificável por registro oficial (CNPJ ativo, endereço real, fundadora real)** e, desde 29/12/2026, tem **LinkedIn, Google Business Profile e Instagram confirmados ativos** pelo proprietário. A review "Yasmin Thuanny" foi confirmada como de cliente real, sem conflito de interesse. O que falta agora é volume: nenhum YouTube, Reddit, Wikipedia, imprensa ou diretório setorial menciona a marca — a ação de maior impacto passa a ser postar com regularidade no LinkedIn recém-vinculado e considerar consolidar as múltiplas contas de Instagram da marca.
