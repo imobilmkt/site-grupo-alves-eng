@@ -1,6 +1,6 @@
 # GEO Audit Report: Grupo Alves Engenharia
 
-**Data da auditoria:** 24/12/2026 (atualizado em 29/12/2026 após correções aplicadas e verificação do proprietário)
+**Data da auditoria:** 24/12/2026 (atualizado em 29/12/2026 após correções aplicadas, verificação do proprietário e confirmação do nº de CREA)
 **URL:** https://grupoalvesengenharia.com.br
 **Tipo de negócio:** Local Business (empreiteira/construtora) com elementos de Agency (portfólio, case studies)
 **Páginas analisadas:** 6 indexáveis (index, empreiteira-construtora-recife, reforma-residencial-boa-viagem, sobre, politica-de-privacidade, termos) + 2 corretamente não-indexáveis (404, obrigado-*)
@@ -10,9 +10,9 @@
 
 ## Resumo Executivo
 
-**GEO Score Geral: ≈62/100 (Regular — faixa Fair, em alta)**
+**GEO Score Geral: ≈65/100 (Regular — faixa Fair, em alta)**
 
-O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes, CSP agora enforced) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Entre 24 e 29/12/2026, o proprietário confirmou e forneceu dados que resolveram praticamente todas as lacunas de consistência: **telefone unificado** (`+558193850266`, igual ao WhatsApp), **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico no schema**, **e-mail oficial corrigido**, **data de fundação e formação da Yasmin Alves (engenheira civil) confirmadas**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais) e a **ausência do nº de registro no CREA**, último item crítico de Expertise/Trust em aberto.
+O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes, CSP agora enforced) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Entre 24 e 29/12/2026, o proprietário confirmou e forneceu dados que resolveram praticamente todas as lacunas de consistência e de Expertise/Trust: **telefone unificado** (`+558193850266`, igual ao WhatsApp), **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico no schema**, **e-mail oficial corrigido**, **data de fundação e formação da Yasmin Alves (engenheira civil) confirmadas**, e **nº de registro no CREA-PE da Yasmin Alves (1820502236PE) e e-mail direto dela (yasmin@grupoalvesengenharia.com) adicionados** ao `Person` schema (`identifier`/`email`), ao texto visível de `sobre.html` e aos arquivos `llms.txt`/`llms-full.txt`. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais).
 
 ### Score Breakdown
 
@@ -20,11 +20,11 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 |---|---|---|---|
 | AI Citability | 78/100 | 25% | 19.5 |
 | Brand Authority | 28/100 | 20% | 5.6 |
-| Content E-E-A-T | 53/100 | 20% | 10.6 |
+| Content E-E-A-T | 63/100 | 20% | 12.6 |
 | Technical GEO | 93/100 | 15% | 13.95 |
-| Schema & Structured Data | 68/100 | 10% | 6.8 |
+| Schema & Structured Data | 72/100 | 10% | 7.2 |
 | Platform Optimization | 60/100 | 10% | 6.0 |
-| **GEO Score Geral** | | | **≈62/100** |
+| **GEO Score Geral** | | | **≈65/100** |
 
 > **Brand Authority atualizado (28/100, antes 15/100).** Desde a verificação de 29/12/2026: LinkedIn da empresa confirmado (`linkedin.com/company/grupoalvesengenharia`) e Google Business Profile confirmado completo e verificado pelo proprietário (5,0★, 6 avaliações reais) — ambos agora no `sameAs` do schema. Segue ausente: YouTube, Reddit, Wikipedia, imprensa e diretórios do setor. Detalhe completo em `GEO-BRAND-MENTIONS.md`.
 
@@ -41,7 +41,7 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 
 ## Issues de Alta Prioridade (corrigir em 1 semana)
 
-1. **Ausência do número de registro no CREA.** Confirmado que Yasmin Alves é engenheira civil (`jobTitle` e descrição do Person schema atualizados em 29/12/2026), mas o nº de registro no CREA ainda não foi informado — maior gap de Expertise/Trust remanescente do site. *(ainda pendente — precisa do número real)*
+1. ~~Ausência do número de registro no CREA.~~ **RESOLVIDO em 29/12/2026** — proprietário confirmou o CREA-PE de Yasmin Alves (1820502236PE, registro pessoa física). Adicionado como `identifier` (`PropertyValue`, `propertyID: "CREA"`) no `Person` schema (3 páginas + `sobre.html`), no texto visível de "Liderança técnica" em `sobre.html`, e em `llms.txt`/`llms-full.txt`. E-mail direto da Yasmin (`yasmin@grupoalvesengenharia.com`) também adicionado ao schema e aos mesmos arquivos.
 2. ~~`sameAs` do schema Organization muito raso.~~ **RESOLVIDO em 29/12/2026** — agora inclui Instagram, LinkedIn (`linkedin.com/company/grupoalvesengenharia`) e a URL canônica do Google Business Profile (`google.com/maps?cid=8554284856604588958`), substituindo o link curto `share.google/...`.
 3. **Página "Sobre" ainda relativamente curta.** ~~Sem ano de fundação, sem credenciais da Yasmin Alves~~ — **parcialmente resolvido em 29/12/2026**: data de fundação (22/02/2024) e especialização (engenheira civil) confirmadas pelo proprietário e aplicadas ao texto visível, ao `foundingDate`/`jobTitle` do schema e ao `llms.txt`/`llms-full.txt`. Ainda falta história da empresa mais detalhada e `sameAs`/`image` própria para o Person de Yasmin Alves.
 4. ~~`llms.txt`/`llms-full.txt` cobrem só 3 das 6 páginas.~~ **RESOLVIDO** — as 6 páginas já estão cobertas, incluindo LinkedIn e Google Maps canônico nos dados de contato.
@@ -83,17 +83,17 @@ Ponto forte do site. Passagens com score alto de citabilidade: a FAQ sobre área
 
 Confirmado via busca web, fetch direto e verificação do proprietário (relatório completo em `GEO-BRAND-MENTIONS.md`): a empresa é legítima (CNPJ ativo desde 22/02/2024, endereço e fundadora reais, Instagram ativo com 1.573 seguidores, LinkedIn e Google Business Profile confirmados), mas **ainda não tem presença de terceiros independente** — nenhuma menção em YouTube, Reddit, Wikipedia, imprensa ou diretórios setoriais do ramo (SINDUSCON-PE, Solutudo, Ohub). Parte da baixa pegada se explica pela empresa ter só 22 meses de existência — mas isso significa que, hoje, nenhuma IA tem fonte independente para corroborar o que o site diz sobre si mesmo.
 
-### Content E-E-A-T (53/100)
+### Content E-E-A-T (63/100)
 
-Experience: projetos reais nomeados, mas 2 das fotos de serviço são "imagem ilustrativa" (stock), declaradas de forma transparente. Expertise: liderança técnica nomeada (Yasmin Alves, engenheira e diretora), mas sem nº de CREA em lugar nenhum. Authoritativeness: página Sobre curta, sem história da empresa. Trustworthiness: ponto mais forte — Política de Privacidade e Termos sólidos (LGPD citada corretamente), CNPJ e endereço visíveis, transparência sobre imagens ilustrativas e sobre o processo comercial.
+Experience: projetos reais nomeados, mas 2 das fotos de serviço são "imagem ilustrativa" (stock), declaradas de forma transparente. Expertise: liderança técnica nomeada (Yasmin Alves, engenheira civil e diretora) **agora com nº de CREA-PE (1820502236PE) visível no texto e no schema** — resolvido em 29/12/2026. Authoritativeness: página Sobre curta, sem história da empresa. Trustworthiness: ponto mais forte — Política de Privacidade e Termos sólidos (LGPD citada corretamente), CNPJ e endereço visíveis, transparência sobre imagens ilustrativas e sobre o processo comercial.
 
 ### Technical GEO (93/100)
 
 Ponto mais forte do site. HTML 100% estático server-rendered — qualquer crawler de IA que não executa JS vê 100% do conteúdo. Crawlability impecável (robots.txt sem bloqueios, sitemap bem formado, meta robots corretos, canonicals self-referencing, redirects em hop único). Security headers fortes (HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy) com uma exceção: CSP ainda em Report-Only. Único outro gap real: imagens sem `srcset`.
 
-### Schema & Structured Data (42/100)
+### Schema & Structured Data (72/100)
 
-Schema tecnicamente bem formado (JSON válido, `@id` consistente entre páginas) mas com uma falha de NAP crítica (telefone divergente) e lacunas estruturais: `sameAs` raso, sem Person schema robusto para a diretora, sem `speakable`, catálogo de serviços incompleto. `FAQPage` e `BreadcrumbList` bem implementados.
+Schema tecnicamente bem formado (JSON válido, `@id` consistente entre páginas). NAP agora 100% consistente (telefone unificado). `sameAs` da Organization já cobre Instagram, LinkedIn e Google Business Profile canônico. `Person` schema da Yasmin Alves agora robusto: `jobTitle`, `email` e `identifier` (CREA-PE) além de `description`. Segue faltando: `speakable`, `sameAs`/`image` próprios para o Person da Yasmin, catálogo de serviços incompleto em algumas páginas. `FAQPage` e `BreadcrumbList` bem implementados.
 
 ### Platform Optimization (56/100)
 
@@ -104,7 +104,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 ## Quick Wins (ainda pendentes)
 
 1. ~~Unificar o telefone~~ — **concluído**: `+558193850266` em todo lugar.
-2. **Adicionar nº de CREA** (da empresa e/ou da Yasmin Alves) no rodapé, em `sobre.html` e no schema `Organization`/`Person`.
+2. ~~Adicionar nº de CREA (da Yasmin Alves) em `sobre.html` e no schema `Person`~~ — **concluído** (CREA-PE 1820502236PE).
 3. ~~Promover o CSP de Report-Only para enforced~~ — **concluído**.
 4. ~~Corrigir o `lastmod` do `sitemap.xml`~~ — **concluído**.
 5. ~~Trocar o link curto do Google Maps por uma URL canônica~~ — **concluído** (`google.com/maps?cid=8554284856604588958`).
@@ -114,7 +114,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 ### Semana 1 — Confiança e consistência de dados (NAP)
 - [x] Unificar telefone entre schema e WhatsApp em todas as páginas
 - [x] Confirmar ano de fundação (22/02/2024) e especialização de Yasmin Alves (engenheira civil) — aplicado ao schema, ao texto visível e ao `llms.txt`
-- [ ] Adicionar nº de CREA (PJ e/ou Yasmin Alves) no rodapé, Sobre e schema
+- [x] Adicionar nº de CREA da Yasmin Alves (CREA-PE 1820502236PE) em Sobre e no schema `Person`
 - [x] Promover CSP para enforced
 - [x] Corrigir `lastmod` do sitemap e confirmar o número real de avaliações do Google (concluído — 6 avaliações, 5,0★)
 
@@ -146,7 +146,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 | `/` (index.html) | Empreiteira e construtora em Recife... | NAP divergente, sameAs raso, 6 frentes vazias, CSP report-only |
 | `/empreiteira-construtora-recife` | Obras comerciais de grande porte | Duplicação de portfólio com home, NAP divergente |
 | `/reforma-residencial-boa-viagem` | Reforma residencial em Boa Viagem | Duplicação de serviços avulsos com home |
-| `/sobre` | Engenharia própria, do projeto à entrega | Conteúdo raso, sem CREA, sem Person schema |
+| `/sobre` | Engenharia própria, do projeto à entrega | Conteúdo raso, mas já com CREA e Person schema (resolvido 29/12/2026) |
 | `/politica-de-privacidade` | Política de Privacidade | Boa qualidade; falta twitter:card |
 | `/termos` | Termos de Uso | Boa qualidade; falta twitter:card |
 
