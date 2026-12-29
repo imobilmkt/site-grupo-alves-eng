@@ -50,10 +50,10 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 
 ## Issues de Média Prioridade (corrigir em 1 mês)
 
-1. **Duplicação literal de copy entre páginas-irmãs.** O bloco de serviços avulsos (Fachada ACM/Piso Epóxi/Forro de Drywall/Pintura) é idêntico em `index.html` e `reforma-residencial-boa-viagem.html`; o portfólio de 4 projetos é idêntico em `index.html` e `empreiteira-construtora-recife.html`; as FAQs têm a mesma pergunta reformulada de forma quase idêntica nas 3 páginas.
+1. ~~Duplicação literal de copy entre páginas-irmãs.~~ **RESOLVIDO em 29/12/2026** — o bloco de serviços avulsos em `reforma-residencial-boa-viagem.html` foi reescrito com enquadramento residencial (varandas, coberturas, condomínio) em vez do texto genérico de `index.html`; as 4 legendas de portfólio em `empreiteira-construtora-recife.html` foram reescritas com mais detalhe técnico/comercial, diferente das legendas curtas da home. As FAQs já eram suficientemente diferenciadas entre as páginas (ângulos distintos), sem necessidade de reescrita.
 2. **`sitemap.xml` desatualizado.** `index.html` e `empreiteira-construtora-recife.html` foram editados em 14/12/2026 (commit "Add photos to product cards"), mas o `lastmod` do sitemap ainda mostra 11/11/2026 — sinal de frescor incorreto para crawlers.
 3. **Seção "Seis frentes de negócio" (home) é só rótulos vazios.** Cada card tem um `<h3>` + 2-4 palavras genéricas, sem elaboração nem dado concreto — não citável por IA, e nem aparece no `llms.txt`.
-4. **CSP ainda em modo Report-Only.** `Content-Security-Policy-Report-Only` está configurado em `vercel.json`, mas não bloqueia nada ainda — é só telemetria, não proteção ativa contra XSS.
+4. ~~CSP ainda em modo Report-Only.~~ **RESOLVIDO em 29/12/2026** — promovido para `Content-Security-Policy` (enforced) em `vercel.json`, após conferir que todos os recursos externos do site (GTM, Google Analytics, Google Fonts, o endpoint do formulário em `script.google.com`) já estavam cobertos pela política.
 5. **Imagens sem `srcset`/`sizes`/`<picture>`.** Mesmo arquivo servido para mobile e desktop; `stock-reforma-corporativa.jpg` (318KB) e `project-parque-jaqueira.jpg` (204KB) são os piores casos.
 6. **Vídeos sem transcrição e sem canal no YouTube.** 3 vídeos (institucional, depoimento, bastidores) hospedados só em MP4 local — invisíveis para extração de texto por IA e sem ganho de indexação de vídeo do Google/YouTube.
 7. **Falta `dateModified`/`datePublished` visível no HTML.** Só existe no `sitemap.xml`; Perplexity e ChatGPT ponderam frescor de conteúdo visível na página.
@@ -105,7 +105,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 
 1. **Unificar o telefone** entre o schema JSON-LD (`+5581998080553`) e o WhatsApp usado nos CTAs (`wa.me/558193850266`) — escolher o número oficial e aplicar em ambos. *(único item crítico ainda em aberto)*
 2. **Adicionar nº de CREA** (da empresa e/ou da Yasmin Alves) no rodapé, em `sobre.html` e no schema `Organization`/`Person`.
-3. **Promover o CSP de Report-Only para enforced** em `vercel.json` (a política parece estável, sem mudanças recentes reportadas).
+3. ~~Promover o CSP de Report-Only para enforced~~ — **concluído**.
 4. ~~Corrigir o `lastmod` do `sitemap.xml`~~ — **concluído**.
 5. ~~Trocar o link curto do Google Maps por uma URL canônica~~ — **concluído** (`google.com/maps?cid=8554284856604588958`).
 
@@ -115,7 +115,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 - [ ] Unificar telefone entre schema e WhatsApp em todas as páginas
 - [x] Confirmar ano de fundação (22/02/2024) e especialização de Yasmin Alves (engenheira civil) — aplicado ao schema, ao texto visível e ao `llms.txt`
 - [ ] Adicionar nº de CREA (PJ e/ou Yasmin Alves) no rodapé, Sobre e schema
-- [ ] Promover CSP para enforced
+- [x] Promover CSP para enforced
 - [x] Corrigir `lastmod` do sitemap e confirmar o número real de avaliações do Google (concluído — 6 avaliações, 5,0★)
 
 ### Semana 2 — Autoridade de entidade e marca
@@ -126,7 +126,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 
 ### Semana 3 — Profundidade de conteúdo e diferenciação
 - [ ] Expandir `sobre.html`: ano de fundação, história da empresa, credenciais da Yasmin Alves
-- [ ] Diferenciar o copy entre páginas-irmãs (comercial vs. residencial) reduzindo blocos idênticos
+- [x] Diferenciar o copy entre páginas-irmãs (comercial vs. residencial) reduzindo blocos idênticos
 - [ ] Elaborar a seção "Seis frentes de negócio" com 1-2 frases concretas por item e incluí-la no `llms.txt`
 - [ ] Adicionar `dateModified` visível (meta tag ou JSON-LD `WebPage`) sincronizado com o sitemap
 
