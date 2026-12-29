@@ -1,6 +1,6 @@
 # GEO Audit Report: Grupo Alves Engenharia
 
-**Data da auditoria:** 24/12/2026
+**Data da auditoria:** 24/12/2026 (atualizado em 29/12/2026 após correções aplicadas e verificação do proprietário)
 **URL:** https://grupoalvesengenharia.com.br
 **Tipo de negócio:** Local Business (empreiteira/construtora) com elementos de Agency (portfólio, case studies)
 **Páginas analisadas:** 6 indexáveis (index, empreiteira-construtora-recife, reforma-residencial-boa-viagem, sobre, politica-de-privacidade, termos) + 2 corretamente não-indexáveis (404, obrigado-*)
@@ -10,43 +10,43 @@
 
 ## Resumo Executivo
 
-**GEO Score Geral: 57/100 (Fraco/Regular — faixa Poor)**
+**GEO Score Geral: ≈61/100 (Regular — faixa Poor/Fair, em alta)**
 
-O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 5 reviews nominais). Mas o score geral é puxado para baixo por quatro lacunas estruturais: **autoridade de marca externa quase nula e agora confirmada por busca real** (nenhuma menção em LinkedIn, YouTube, Reddit, imprensa ou diretórios setoriais — só o próprio site e um Instagram inativo há 8 meses), **um possível conflito de interesse em uma das 5 reviews do schema** (ver Achado Crítico Adicional abaixo), **schema markup com erro de NAP** (telefone do schema diverge do WhatsApp usado em todos os CTAs) e **inconsistência de dados** (sitemap desatualizado, e-mail com domínio divergente). Nenhuma dessas lacunas exige reescrever o site — são, em sua maioria, correções pontuais de alto impacto.
+O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Em 29/12/2026, o proprietário confirmou e forneceu dados que resolveram várias lacunas: **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico agora estão no schema**, e o **e-mail oficial foi corrigido**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais — Instagram inativo há 8 meses) e **schema markup com erro de NAP remanescente** (telefone do schema `+5581998080553` ainda diverge do WhatsApp `wa.me/558193850266` usado em todos os CTAs — não resolvido, aguardando confirmação de qual é o número oficial).
 
 ### Score Breakdown
 
 | Categoria | Score | Peso | Score Ponderado |
 |---|---|---|---|
 | AI Citability | 78/100 | 25% | 19.5 |
-| Brand Authority | 15/100 | 20% | 3.0 |
+| Brand Authority | 28/100 | 20% | 5.6 |
 | Content E-E-A-T | 53/100 | 20% | 10.6 |
 | Technical GEO | 93/100 | 15% | 13.95 |
-| Schema & Structured Data | 42/100 | 10% | 4.2 |
-| Platform Optimization | 56/100 | 10% | 5.6 |
-| **GEO Score Geral** | | | **≈57/100** |
+| Schema & Structured Data | 58/100 | 10% | 5.8 |
+| Platform Optimization | 60/100 | 10% | 6.0 |
+| **GEO Score Geral** | | | **≈61/100** |
 
-> **Brand Authority confirmado por busca real (15/100).** A verificação externa (skill `geo-brand-mentions`, relatório completo em `GEO-BRAND-MENTIONS.md`) confirmou: CNPJ ativo e verificável (54.020.041/0001-79, aberto em 22/02/2024 — empresa tem só 22 meses, o que explica boa parte da baixa pegada externa), fundadora real (Yasmin Thuanny Alves da Silva Pessoa), e um Instagram real com 1.573 seguidores mas **sem post próprio há ~8 meses**. Nenhuma presença encontrada em LinkedIn, YouTube, Reddit, Wikipedia, imprensa ou diretórios do setor. A fórmula padrão da skill (muito pesada em YouTube/Reddit) daria 5/100; usamos 15/100 como leitura ajustada ao porte/idade real da empresa — ainda assim, uma das categorias mais fracas do audit.
+> **Brand Authority atualizado (28/100, antes 15/100).** Desde a verificação de 29/12/2026: LinkedIn da empresa confirmado (`linkedin.com/company/grupoalvesengenharia`) e Google Business Profile confirmado completo e verificado pelo proprietário (5,0★, 6 avaliações reais) — ambos agora no `sameAs` do schema. Segue ausente: YouTube, Reddit, Wikipedia, imprensa e diretórios do setor. Detalhe completo em `GEO-BRAND-MENTIONS.md`.
 
-## Achado Crítico Adicional (da verificação de marca)
+## Achado Crítico Adicional — RESOLVIDO em 29/12/2026
 
-A sócia-administradora da empresa — **Yasmin Thuanny Alves da Silva Pessoa**, confirmada via CNPJ — tem o mesmo nome incomum ("Yasmin Thuanny") de uma das 5 avaliações usadas no schema `Review`/`AggregateRating` do site. Não foi possível confirmar com certeza se é a mesma pessoa (sem acesso direto ao Google Business Profile), mas a coincidência exige **verificação manual urgente**: se a sócia avaliou a própria empresa, isso é conflito de interesse em avaliação, mesmo sendo uma pessoa real — reforça o já apontado risco de "self-serving review" do audit de Schema, e deve ser corrigido antes de qualquer outra ação deste relatório.
+~~A sócia-administradora da empresa — Yasmin Thuanny Alves da Silva Pessoa — tem o mesmo nome incomum de uma das 5 avaliações do schema.~~ **O proprietário confirmou que não é a mesma pessoa.** Review mantida no schema sem alterações; nenhum conflito de interesse. O Google Business Profile real (visto via screenshot) mostra **6 avaliações, 5,0★** — o `reviewCount` do schema foi corrigido de 5 para 6 em todas as páginas.
 
 ---
 
 ## Issues Críticos (corrigir imediatamente)
 
-1. **Inconsistência de telefone (NAP) entre schema e site.** O JSON-LD `HomeAndConstructionBusiness` declara `telephone: "+5581998080553"`, mas todos os botões "Fale conosco" do site usam `wa.me/558193850266` — um número completamente diferente. Isso confunde buscadores e IAs sobre qual é o telefone real da empresa, e pode quebrar a correspondência com o Google Business Profile. *(index.html, empreiteira-construtora-recife.html, reforma-residencial-boa-viagem.html)*
-2. **AggregateRating potencialmente não auditável/seletivo, e com possível conflito de interesse confirmado parcialmente.** O schema declara 5 de 5 avaliações, todas 5 estrelas (`reviewCount: "5"`). A verificação de marca (CNPJ) confirmou que a sócia-administradora se chama **Yasmin Thuanny Alves da Silva Pessoa** — nome que coincide com um dos 5 avaliadores listados ("Yasmin Thuanny") no schema. **Verificar urgentemente no Google Business Profile se é a mesma pessoa**; se for, é uma review da própria dona da empresa, o que configura conflito de interesse mesmo sendo uma avaliação "real". Adicionalmente, desde 2019 o Google não exibe rich snippet de estrelas para Review/AggregateRating self-publicado sobre a própria organização — hoje esse markup tem valor zero em SEO clássico, só semântico para IA.
+1. **Inconsistência de telefone (NAP) entre schema e site — AINDA NÃO RESOLVIDO.** O JSON-LD `HomeAndConstructionBusiness` declara `telephone: "+5581998080553"`, mas todos os botões "Fale conosco" do site usam `wa.me/558193850266` — um número completamente diferente. Isso confunde buscadores e IAs sobre qual é o telefone real da empresa, e pode quebrar a correspondência com o Google Business Profile. Aguardando confirmação do proprietário sobre qual número é o oficial antes de unificar. *(index.html, empreiteira-construtora-recife.html, reforma-residencial-boa-viagem.html)*
+2. ~~AggregateRating com possível conflito de interesse.~~ **RESOLVIDO em 29/12/2026** — o proprietário confirmou que "Yasmin Thuanny" (review) não é a sócia-administradora. `reviewCount` corrigido de 5 para 6 para bater com o Google Business Profile real (5,0★, 6 avaliações).
 
 ## Issues de Alta Prioridade (corrigir em 1 semana)
 
-1. **Ausência total de registro CREA/ART.** Nenhuma página menciona o número de registro no CREA (da pessoa jurídica ou da responsável técnica Yasmin Alves). Para uma empreiteira que se posiciona como "engenharia própria" no Brasil, isso é o selo legal de competência técnica — maior gap de Expertise/Trust do site.
-2. **`sameAs` do schema Organization muito raso.** Apenas 2 links (Instagram + link curto de compartilhamento do Google Maps, `share.google/...`). Faltam: LinkedIn da empresa, URL canônica do Google Business Profile (Place ID, não o link de compartilhamento que depende de JS), e idealmente Wikidata. Esse mesmo gap foi sinalizado de forma independente por 3 dos 5 subagentes (AI Visibility, Platform Optimization, Schema).
-3. **Página "Sobre" rasa (~420 palavras).** Sem ano de fundação, sem história da empresa, sem credenciais detalhadas da Yasmin Alves (formação, instituição), sem Person schema dedicado — hoje ela existe só como objeto embutido (`founder: {name, jobTitle}`) sem `@id`, `sameAs` ou `image` próprios.
-4. **`llms.txt`/`llms-full.txt` cobrem só 3 das 6 páginas do sitemap.** Faltam `/sobre`, `/politica-de-privacidade` e `/termos` — um assistente de IA que só lê esses arquivos não sabe que a página Sobre existe.
-5. **Nenhuma verificação no Bing Webmaster Tools / IndexNow.** Sem meta tag `msvalidate.01`, sem arquivo de chave IndexNow — maior gap específico de Bing Copilot (score 47/100, o mais baixo entre as 5 plataformas avaliadas).
-6. **Schema de geolocalização e vídeo ausentes.** Falta `geo`/`hasMap` (lat/long) no `HomeAndConstructionBusiness` e `VideoObject` para os 3 vídeos institucionais embutidos — ambos relevantes para Google AI Overviews e Gemini.
+1. **Ausência total de registro CREA/ART.** Nenhuma página menciona o número de registro no CREA (da pessoa jurídica ou da responsável técnica Yasmin Alves). Para uma empreiteira que se posiciona como "engenharia própria" no Brasil, isso é o selo legal de competência técnica — maior gap de Expertise/Trust do site. *(ainda pendente — precisa do número real)*
+2. ~~`sameAs` do schema Organization muito raso.~~ **RESOLVIDO em 29/12/2026** — agora inclui Instagram, LinkedIn (`linkedin.com/company/grupoalvesengenharia`) e a URL canônica do Google Business Profile (`google.com/maps?cid=8554284856604588958`), substituindo o link curto `share.google/...`.
+3. **Página "Sobre" rasa (~420 palavras).** Sem ano de fundação, sem história da empresa, sem credenciais detalhadas da Yasmin Alves (formação, instituição) — já tem Person schema dedicado (`@id`), mas ainda sem `sameAs`/`image` próprios. *(parcialmente resolvido na rodada anterior; conteúdo textual segue raso)*
+4. ~~`llms.txt`/`llms-full.txt` cobrem só 3 das 6 páginas.~~ **RESOLVIDO** — as 6 páginas já estão cobertas, incluindo LinkedIn e Google Maps canônico nos dados de contato.
+5. **Nenhuma verificação no Bing Webmaster Tools / IndexNow.** Sem meta tag `msvalidate.01`, sem arquivo de chave IndexNow — maior gap específico de Bing Copilot (score 47/100, o mais baixo entre as 5 plataformas avaliadas). *(precisa de acesso à conta do proprietário)*
+6. ~~Schema de geolocalização e vídeo ausentes.~~ **RESOLVIDO** — `geo`/`hasMap` e `VideoObject` já adicionados na rodada anterior.
 
 ## Issues de Média Prioridade (corrigir em 1 mês)
 
@@ -58,7 +58,7 @@ A sócia-administradora da empresa — **Yasmin Thuanny Alves da Silva Pessoa**,
 6. **Vídeos sem transcrição e sem canal no YouTube.** 3 vídeos (institucional, depoimento, bastidores) hospedados só em MP4 local — invisíveis para extração de texto por IA e sem ganho de indexação de vídeo do Google/YouTube.
 7. **Falta `dateModified`/`datePublished` visível no HTML.** Só existe no `sitemap.xml`; Perplexity e ChatGPT ponderam frescor de conteúdo visível na página.
 8. **Catálogo de serviços (schema) incompleto.** `hasOfferCatalog`/`makesOffer` não cobre as 6 frentes de negócio da home nem os 4 serviços avulsos de reforma — só as páginas de serviço comercial/residencial têm `Service` schema.
-9. **E-mail do schema usa domínio `.com`** (`comercial@grupoalvesengenharia.com`) enquanto o site é `.com.br` — vale confirmar se é proposital.
+9. ~~E-mail do schema usa domínio `.com`~~ — **RESOLVIDO em 29/12/2026**: confirmado oficial `grupoalvescomercial@gmail.com`, atualizado em todas as páginas e nos arquivos `llms.txt`/`llms-full.txt`.
 
 ## Issues de Baixa Prioridade (otimizar quando possível)
 
@@ -101,13 +101,13 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 
 ---
 
-## Quick Wins (implementar esta semana)
+## Quick Wins (ainda pendentes)
 
-1. **Unificar o telefone** entre o schema JSON-LD (`+5581998080553`) e o WhatsApp usado nos CTAs (`wa.me/558193850266`) — escolher o número oficial e aplicar em ambos.
+1. **Unificar o telefone** entre o schema JSON-LD (`+5581998080553`) e o WhatsApp usado nos CTAs (`wa.me/558193850266`) — escolher o número oficial e aplicar em ambos. *(único item crítico ainda em aberto)*
 2. **Adicionar nº de CREA** (da empresa e/ou da Yasmin Alves) no rodapé, em `sobre.html` e no schema `Organization`/`Person`.
 3. **Promover o CSP de Report-Only para enforced** em `vercel.json` (a política parece estável, sem mudanças recentes reportadas).
-4. **Corrigir o `lastmod` do `sitemap.xml`** para refletir as edições reais de 14/12/2026 em `index.html` e `empreiteira-construtora-recife.html`.
-5. **Trocar o link curto do Google Maps por uma URL canônica** (Place ID/`g.page`) no `sameAs` do schema.
+4. ~~Corrigir o `lastmod` do `sitemap.xml`~~ — **concluído**.
+5. ~~Trocar o link curto do Google Maps por uma URL canônica~~ — **concluído** (`google.com/maps?cid=8554284856604588958`).
 
 ## Plano de 30 Dias
 
@@ -115,12 +115,12 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 - [ ] Unificar telefone entre schema e WhatsApp em todas as páginas
 - [ ] Adicionar nº de CREA (PJ e/ou Yasmin Alves) no rodapé, Sobre e schema
 - [ ] Promover CSP para enforced
-- [ ] Corrigir `lastmod` do sitemap e confirmar o número real de avaliações do Google antes de manter "5" fixo no `AggregateRating`
+- [x] Corrigir `lastmod` do sitemap e confirmar o número real de avaliações do Google (concluído — 6 avaliações, 5,0★)
 
 ### Semana 2 — Autoridade de entidade e marca
-- [ ] Criar/confirmar perfil da empresa no LinkedIn e adicionar ao `sameAs`
-- [ ] Substituir o link curto do Google Maps pela URL canônica do Google Business Profile
-- [ ] Criar Person schema dedicado para Yasmin Alves (`@id`, `image`, `sameAs`, `knowsAbout`), referenciado como `founder`
+- [x] Criar/confirmar perfil da empresa no LinkedIn e adicionar ao `sameAs`
+- [x] Substituir o link curto do Google Maps pela URL canônica do Google Business Profile
+- [x] Criar Person schema dedicado para Yasmin Alves (`@id`), referenciado como `founder` *(ainda falta `image`/`sameAs` próprios)*
 - [ ] Verificar domínio no Bing Webmaster Tools (meta `msvalidate.01`) e submeter sitemap
 
 ### Semana 3 — Profundidade de conteúdo e diferenciação
