@@ -10,9 +10,9 @@
 
 ## Resumo Executivo
 
-**GEO Score Geral: ≈61/100 (Regular — faixa Poor/Fair, em alta)**
+**GEO Score Geral: ≈62/100 (Regular — faixa Fair, em alta)**
 
-O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Em 29/12/2026, o proprietário confirmou e forneceu dados que resolveram várias lacunas: **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico agora estão no schema**, e o **e-mail oficial foi corrigido**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais — o Instagram está ativo, confirmado pelo proprietário, corrigindo uma leitura automatizada anterior equivocada) e **schema markup com erro de NAP remanescente** (telefone do schema `+5581998080553` ainda diverge do WhatsApp `wa.me/558193850266` usado em todos os CTAs — não resolvido, aguardando confirmação de qual é o número oficial).
+O site tem uma **fundação técnica excelente** (HTML 100% estático server-rendered, crawlers de IA sem bloqueio, `llms.txt`/`llms-full.txt` já publicados, headers de segurança fortes, CSP agora enforced) e conteúdo com dados primários reais e verificáveis (obras nomeadas com cliente/bairro/ano, CNPJ, 6 reviews reais no Google). Entre 24 e 29/12/2026, o proprietário confirmou e forneceu dados que resolveram praticamente todas as lacunas de consistência: **telefone unificado** (`+558193850266`, igual ao WhatsApp), **a review "Yasmin Thuanny" não é da sócia-administradora** (conflito de interesse descartado), **LinkedIn e Google Business Profile canônico no schema**, **e-mail oficial corrigido**, **data de fundação e formação da Yasmin Alves (engenheira civil) confirmadas**. O que ainda puxa o score para baixo: **autoridade de marca externa ainda baixa** (nenhuma menção em YouTube, Reddit, imprensa ou diretórios setoriais) e a **ausência do nº de registro no CREA**, último item crítico de Expertise/Trust em aberto.
 
 ### Score Breakdown
 
@@ -22,9 +22,9 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 | Brand Authority | 28/100 | 20% | 5.6 |
 | Content E-E-A-T | 53/100 | 20% | 10.6 |
 | Technical GEO | 93/100 | 15% | 13.95 |
-| Schema & Structured Data | 58/100 | 10% | 5.8 |
+| Schema & Structured Data | 68/100 | 10% | 6.8 |
 | Platform Optimization | 60/100 | 10% | 6.0 |
-| **GEO Score Geral** | | | **≈61/100** |
+| **GEO Score Geral** | | | **≈62/100** |
 
 > **Brand Authority atualizado (28/100, antes 15/100).** Desde a verificação de 29/12/2026: LinkedIn da empresa confirmado (`linkedin.com/company/grupoalvesengenharia`) e Google Business Profile confirmado completo e verificado pelo proprietário (5,0★, 6 avaliações reais) — ambos agora no `sameAs` do schema. Segue ausente: YouTube, Reddit, Wikipedia, imprensa e diretórios do setor. Detalhe completo em `GEO-BRAND-MENTIONS.md`.
 
@@ -36,7 +36,7 @@ O site tem uma **fundação técnica excelente** (HTML 100% estático server-ren
 
 ## Issues Críticos (corrigir imediatamente)
 
-1. **Inconsistência de telefone (NAP) entre schema e site — AINDA NÃO RESOLVIDO.** O JSON-LD `HomeAndConstructionBusiness` declara `telephone: "+5581998080553"`, mas todos os botões "Fale conosco" do site usam `wa.me/558193850266` — um número completamente diferente. Isso confunde buscadores e IAs sobre qual é o telefone real da empresa, e pode quebrar a correspondência com o Google Business Profile. Aguardando confirmação do proprietário sobre qual número é o oficial antes de unificar. *(index.html, empreiteira-construtora-recife.html, reforma-residencial-boa-viagem.html)*
+1. ~~Inconsistência de telefone (NAP) entre schema e site.~~ **RESOLVIDO em 29/12/2026** — o proprietário confirmou o número oficial (`+55 81 9385-0266`), igual ao já usado no WhatsApp. O `telephone` do schema e todos os links `tel:`/texto visível (antes `+5581998080553` / "(81) 99808-0553") foram atualizados para `+558193850266` / "(81) 9385-0266" em todas as páginas e nos arquivos `llms.txt`/`llms-full.txt`, agora consistentes com o WhatsApp em todos os pontos de contato do site.
 2. ~~AggregateRating com possível conflito de interesse.~~ **RESOLVIDO em 29/12/2026** — o proprietário confirmou que "Yasmin Thuanny" (review) não é a sócia-administradora. `reviewCount` corrigido de 5 para 6 para bater com o Google Business Profile real (5,0★, 6 avaliações).
 
 ## Issues de Alta Prioridade (corrigir em 1 semana)
@@ -103,7 +103,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 
 ## Quick Wins (ainda pendentes)
 
-1. **Unificar o telefone** entre o schema JSON-LD (`+5581998080553`) e o WhatsApp usado nos CTAs (`wa.me/558193850266`) — escolher o número oficial e aplicar em ambos. *(único item crítico ainda em aberto)*
+1. ~~Unificar o telefone~~ — **concluído**: `+558193850266` em todo lugar.
 2. **Adicionar nº de CREA** (da empresa e/ou da Yasmin Alves) no rodapé, em `sobre.html` e no schema `Organization`/`Person`.
 3. ~~Promover o CSP de Report-Only para enforced~~ — **concluído**.
 4. ~~Corrigir o `lastmod` do `sitemap.xml`~~ — **concluído**.
@@ -112,7 +112,7 @@ Google AI Overviews é a plataforma mais bem atendida (68/100) graças ao schema
 ## Plano de 30 Dias
 
 ### Semana 1 — Confiança e consistência de dados (NAP)
-- [ ] Unificar telefone entre schema e WhatsApp em todas as páginas
+- [x] Unificar telefone entre schema e WhatsApp em todas as páginas
 - [x] Confirmar ano de fundação (22/02/2024) e especialização de Yasmin Alves (engenheira civil) — aplicado ao schema, ao texto visível e ao `llms.txt`
 - [ ] Adicionar nº de CREA (PJ e/ou Yasmin Alves) no rodapé, Sobre e schema
 - [x] Promover CSP para enforced
